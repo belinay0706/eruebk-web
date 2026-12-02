@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERÜ Endüstri ve Bilim Kulübü | Geleceğe Yön Ver</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+          colors: {
+            ebkNavy: '#0A192F',
+            ebkBlue: '#1D4ED8',
+            ebkOrange: '#F97316',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Üst Menü (Navbar) -->
+  <header class="sticky top-0 z-50 bg-ebkNavy/95 backdrop-blur border-b border-slate-800 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3.5 group">
+        <div class="w-12 h-12 rounded-full bg-white p-0.5 flex items-center justify-center shadow-lg overflow-hidden shrink-0 border-2 border-ebkOrange/80 group-hover:scale-105 transition">
+          <img src="logo.png" onerror="this.onerror=null; this.src='logo.jpg';" alt="ERÜ EBK Logosu" class="w-full h-full object-contain rounded-full" />
+        </div>
+        <div>
+          <span class="font-bold text-lg tracking-tight block leading-none">Endüstri ve Bilim Kulübü</span>
+          <span class="text-xs text-slate-400">Erciyes Üniversitesi</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#izimiz" class="hover:text-ebkOrange transition">İzimiz</a>
+        <a href="#vizyon-misyon" class="hover:text-ebkOrange transition">Misyon & Vizyon</a>
+        <a href="#birimler" class="hover:text-ebkOrange transition">Birimler</a>
+        <a href="#birim-testi" class="hover:text-ebkOrange transition">Birimini Bul ✨</a>
+        <a href="#etkinlikler" class="hover:text-ebkOrange transition">Etkinlik Arşivi</a>
+      </nav>
+
+      <a href="#uye-ol" class="bg-ebkOrange hover:bg-orange-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition shadow-md shadow-orange-500/20">
+        Aramıza Katıl 🚀
+      </a>
+    </div>
+  </header>
+
+  <!-- 1. Ana Ekran (Hero Section) -->
+  <section class="relative overflow-hidden bg-ebkNavy text-white py-24 lg:py-32">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_#1D4ED8_0%,_transparent_45%)] opacity-45"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-ebkOrange/20 rounded-full blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-950/80 border border-blue-700/50 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-6">
+        2000'den Bugüne • Köklü Mühendislik ve Girişimcilik Topluluğu
+      </span>
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+        Geleceğe <span class="text-transparent bg-clip-text bg-gradient-to-r from-ebkOrange to-amber-400">Yön Ver</span>
+      </h1>
+      <p class="max-w-2xl mx-auto text-lg sm:text-xl text-slate-300 mb-10 leading-relaxed">
+        Erciyes Üniversitesi'nin en fazla aktif üyeye sahip kulüplerinden biri olarak; akademi ile iş dünyası arasında köprü kuruyor, inovatif fikirleri gerçeğe dönüştürüyoruz.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#birim-testi" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-ebkOrange hover:bg-orange-600 font-semibold text-white transition shadow-lg shadow-orange-500/25">
+          Sana Uygun Birimi Bul 🎯
+        </a>
+        <a href="#etkinlikler" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-slate-800/80 hover:bg-slate-700 border border-slate-700 font-semibold text-white transition">
+          Etkinlik Arşivini İncele 📅
+        </a>
+      </div>
+
+      <!-- Hızlı İstatistikler -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mt-20 pt-10 border-t border-slate-800/80">
+        <div>
+          <div class="text-3xl font-extrabold text-ebkOrange">2000</div>
+          <div class="text-sm text-slate-400 mt-1">Kuruluş Yılı</div>
+        </div>
+        <div>
+          <div class="text-3xl font-extrabold text-white">7 Birim</div>
+          <div class="text-sm text-slate-400 mt-1">Organizasyon Yapısı</div>
+        </div>
+        <div>
+          <div class="text-3xl font-extrabold text-blue-400">10+</div>
+          <div class="text-sm text-slate-400 mt-1">Geleneksel ProjeT Zirvesi</div>
+        </div>
+        <div>
+          <div class="text-3xl font-extrabold text-ebkOrange">ERUJET</div>
+          <div class="text-sm text-slate-400 mt-1">TEKNOFEST Türkiye 8.'si</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. İzimiz (Tarihçe) -->
+  <section id="izimiz" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="text-ebkOrange font-bold text-sm uppercase tracking-wider">İzimiz & Hikayemiz</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-ebkNavy mt-2">Çeyrek Asrı Aşan Bir Öğrenci Hareketi</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div class="space-y-5 text-slate-600 leading-relaxed">
+          <p>
+            <strong class="text-ebkNavy">Endüstri ve Bilim Kulübü</strong>, 2000 yılında Erciyes Üniversitesi Endüstri Mühendisliği öğrencileri tarafından <em>İlim Araştırma ve Yayma Kulübü</em> adıyla kuruldu. 2002 yılında bugünkü adını alarak üniversite genelinde çok disiplinli bir gelişim merkezine dönüştü.
+          </p>
+          <p>
+            Düzenlediğimiz her organizasyonu; <em>"Topluma nasıl değer katabiliriz, gençlere nasıl yeni ufuklar açabiliriz ve ülkemizi nasıl ileriye taşıyabiliriz?"</em> düşüncesiyle hazırlıyoruz. Kayseri'den ve Türkiye genelinden önde gelen firmaların temsilcileriyle öğrencileri buluşturuyoruz.
+          </p>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-8 space-y-6">
+          <div class="flex gap-4">
+            <div class="w-14 h-12 shrink-0 rounded-xl bg-blue-100 text-ebkBlue font-bold flex items-center justify-center">2000</div>
+            <div>
+              <h4 class="font-bold text-ebkNavy">Temellerin Atılması</h4>
+              <p class="text-sm text-slate-600 mt-1">ERÜ Endüstri Mühendisliği öğrencilerinin girişimiyle ilk adımlar atıldı.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-14 h-12 shrink-0 rounded-xl bg-orange-100 text-ebkOrange font-bold flex items-center justify-center">2002</div>
+            <div>
+              <h4 class="font-bold text-ebkNavy">Endüstri ve Bilim Kulübü</h4>
+              <p class="text-sm text-slate-600 mt-1">Kulüp adı yenilendi ve tüm fakültelere hitap eden büyük zirveler başladı.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-14 h-12 shrink-0 rounded-xl bg-ebkNavy text-white font-bold flex items-center justify-center">2022</div>
+            <div>
+              <h4 class="font-bold text-ebkNavy">ERUJET & TEKNOFEST Başarısı</h4>
+              <p class="text-sm text-slate-600 mt-1">Proje ve Ar-Ge birimi bünyesinde kurulan ERUJET İHA takımı Türkiye 8.'si oldu ve TÜBİTAK desteği kazandı.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Amaç, Vizyon & Misyon -->
+  <section id="vizyon-misyon" class="py-20 bg-slate-50 border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-ebkBlue/40 transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-ebkBlue flex items-center justify-center font-extrabold text-xl mb-5">01</div>
+          <h3 class="text-xl font-bold text-ebkNavy mb-3">Amacımız</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Mühendislik Fakültesi ve Endüstri Mühendisliği başta olmak üzere tüm üniversite öğrencilerinin akademik bilgi ve birikimlerini girişimci etkinliklerle pratiğe dönüştürmelerini sağlamak.
+          </p>
+        </div>
+
+        <div class="bg-ebkNavy text-white p-8 rounded-2xl shadow-lg">
+          <div class="w-12 h-12 rounded-xl bg-ebkOrange text-white flex items-center justify-center font-extrabold text-xl mb-5">02</div>
+          <h3 class="text-xl font-bold mb-3">Vizyonumuz</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Sorunun değil çözümün bir parçası olmayı hedefleyerek <strong class="text-ebkOrange">"bir + bir biz eder"</strong> düşüncesiyle hareket ediyor; aktif, yenilikçi ve ülkesine değer katan bireyler yetiştiriyoruz.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-ebkOrange/40 transition">
+          <div class="w-12 h-12 rounded-xl bg-orange-50 text-ebkOrange flex items-center justify-center font-extrabold text-xl mb-5">03</div>
+          <h3 class="text-xl font-bold text-ebkNavy mb-3">Misyonumuz</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Kişisel gelişim konferansları, sektörel söyleşiler, teknik geziler ve sosyal sorumluluk projeleriyle öğrencileri kariyerlerine donanımlı hazırlamak.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 7 Çalışma Birimimiz & ERUJET Proje Takımı -->
+  <section id="birimler" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="text-ebkBlue font-bold text-sm uppercase tracking-wider">Organizasyon Yapımız</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-ebkNavy mt-2">7 Aktif Çalışma Birimimiz</h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          Endüstri Mühendisliği'nin temelini oluşturan verimlilik ve kalite anlayışıyla her birimimiz mentorluk sistemiyle geleceğin liderlerini yetiştirir.
+        </p>
+      </div>
+
+      <!-- 7 Birim Kartı (Üstte 4, Altta 3 Ortalanmış Eşit Kart) -->
+      <div class="space-y-6 mb-14">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-md transition">
+            <span class="text-2xl">🚀</span>
+            <h3 class="font-bold text-ebkNavy text-lg mt-3 mb-2">Proje ve Ar-Ge Birimi</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">TÜBİTAK ve TEKNOFEST projelerini yönetir, öğrencilere mentorluk ve kaynak sağlar. ERUJET bu birim bünyesindedir.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-md transition">
+            <span class="text-2xl">🎓</span>
+            <h3 class="font-bold text-ebkNavy text-lg mt-3 mb-2">Eğitim Birimi</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Kulübün en büyük organizasyonu olan <strong>ProjeT</strong> başta olmak üzere konferans, panel ve seminerleri düzenler.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-md transition">
+            <span class="text-2xl">🤝</span>
+            <h3 class="font-bold text-ebkNavy text-lg mt-3 mb-2">İnsan Kaynakları Birimi</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Üye kayıtları, kamu/sanayi bağlantıları ve ekip içi performans değerlendirme süreçlerini yürütür.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-md transition">
+            <span class="text-2xl">🏭</span>
+            <h3 class="font-bold text-ebkNavy text-lg mt-3 mb-2">Teknik Gezi Birimi</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Şehir içi ve şehir dışı fabrika/kurum gezileriyle teorik mühendislik bilgilerini üretim sahasında pekiştirir.</p>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:max-w-5xl lg:mx-auto">
+          <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-md transition">
+            <span class="text-2xl">🌱</span>
+            <h3 class="font-bold text-ebkNavy text-lg mt-3 mb-2">Sosyal Sorumluluk ve Aktivite</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Köy okulu projeleri, fidan dikimi ve geleneksel voleybol turnuvası gibi sosyal etkinlikleri organize eder.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-md transition">
+            <span class="text-2xl">📣</span>
+            <h3 class="font-bold text-ebkNavy text-lg mt-3 mb-2">Basın Yayın Birimi</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Sosyal medya yönetimi, etkinlik afiş tasarımları, dijital iletişim ve tanıtım standı süreçlerini yönetir.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-md transition">
+            <span class="text-2xl">💼</span>
+            <h3 class="font-bold text-ebkNavy text-lg mt-3 mb-2">Finans ve Mali İşler Birimi</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Zirveler, eğitimler, sosyal sorumluluk projeleri ve teknik geziler için kurumsal sponsorluk anlaşmalarını yürütür.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ERUJET Özel Vitrini -->
+      <div class="rounded-3xl bg-gradient-to-r from-ebkNavy via-slate-900 to-blue-950 text-white p-8 sm:p-12 shadow-xl border border-blue-800/40 flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div class="max-w-2xl">
+          <span class="inline-block px-3 py-1 rounded-full bg-ebkOrange/20 text-ebkOrange text-xs font-bold uppercase tracking-wider mb-3">
+            Havacılık ve Uzay Teknolojileri • 2022
+          </span>
+          <h3 class="text-2xl sm:text-3xl font-extrabold mb-3">ERUJET Proje Takımı</h3>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Proje ve Ar-Ge Birimimiz bünyesinde kurulan ERUJET; 2022 TEKNOFEST Uluslararası İnsansız Hava Aracı yarışmasında <strong>"Delta Sabit Kanat İHA ile Yere Dayalı Radar Anten Modellerinin Havadan Tespiti"</strong> projesiyle <strong>Türkiye 8.'si</strong> olmuş ve <strong>TÜBİTAK</strong> desteği kazanmıştır.
+          </p>
+        </div>
+        <div class="shrink-0 bg-white/10 backdrop-blur border border-white/15 rounded-2xl p-6 text-center min-w-[220px]">
+          <div class="text-3xl font-extrabold text-ebkOrange">Türkiye 8.'si</div>
+          <div class="text-xs text-slate-300 mt-1">TEKNOFEST Uluslararası İHA</div>
+          <div class="mt-3 pt-3 border-t border-white/10 text-xs font-semibold text-blue-300">TÜBİTAK Proje Destekli</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. İnteraktif 3 Soruluk Birim Eşleştirici Mini Testi -->
+  <section id="birim-testi" class="py-20 bg-slate-100 border-y border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl shadow-lg border border-slate-200/80 p-8 sm:p-10">
+        <div class="text-center mb-8">
+          <span class="text-ebkOrange font-bold text-xs uppercase tracking-wider">İnteraktif Keşif</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-ebkNavy mt-1">Hangi EBK Birimi Sana Göre? ✨</h2>
+          <p class="text-slate-500 text-sm mt-2">3 hızlı soruyu yanıtla, 7 birimimiz arasından sana en uygun olanı hemen keşfet!</p>
+        </div>
+
+        <div id="quiz-container" class="space-y-6">
+          <div>
+            <p class="font-bold text-ebkNavy text-sm mb-3">1. Bir organizasyonda seni en çok ne heyecanlandırır?</p>
+            <div class="grid sm:grid-cols-2 gap-3">
+              <button type="button" onclick="selectAnswer(0, 'arge', this)" class="quiz-btn-0 text-left p-3.5 rounded-xl border border-slate-200 hover:border-ebkOrange text-sm transition">🛠️ Teknoloji, İHA ve Ar-Ge projeleri geliştirmek</button>
+              <button type="button" onclick="selectAnswer(0, 'egitim', this)" class="quiz-btn-0 text-left p-3.5 rounded-xl border border-slate-200 hover:border-ebkOrange text-sm transition">🎤 Dev zirveler ve sektör konuşmaları planlamak</button>
+              <button type="button" onclick="selectAnswer(0, 'basin', this)" class="quiz-btn-0 text-left p-3.5 rounded-xl border border-slate-200 hover:border-ebkOrange text-sm transition">🎨 Tasarım, sosyal medya ve afiş kurgulamak</button>
+              <button type="button" onclick="selectAnswer(0, 'finans', this)" class="quiz-btn-0 text-left p-3.5 rounded-xl border border-slate-200 hover:border-ebkOrange text-sm transition">💼 Markalarla görüşmek ve sponsorluk anlaşmaları kurmak</button>
+            </div>
+          </div>
+
+          <div>
+            <p class="font-bold text-ebkNavy text-sm mb-3">2. Hangi saha deneyimi sana daha yakın geliyor?</p>
+            <div class="grid sm:grid-cols-2 gap-3">
+              <button type="button" onclick="selectAnswer(1, 'gezi', this)" class="quiz-btn-1 text-left p-3.5 rounded-xl border border-slate-200 hover:border-ebkOrange text-sm transition">🏭 Fabrikaların üretim hatlarını yerinde incelemek</button>
+              <button type="button" onclick="selectAnswer(1, 'sosyal', this)" class="quiz-btn-1 text-left p-3.5 rounded-xl border border-slate-200 hover:border-ebkOrange text-sm transition">🌱 Köy okulu yenileme, fidan dikimi ve spor turnuvaları</button>
+              <button type="button" onclick="selectAnswer(1, 'ik', this)" class="quiz-btn-1 text-left p-3.5 rounded-xl border border-slate-200 hover:border-ebkOrange text-sm transition">🤝 Üye iletişimi, ekip uyumu ve kurum bağlantıları</button>
+              <button type="button" onclick="selectAnswer(1, 'arge', this)" class="quiz-btn-1 text-left p-3.5 rounded-xl border border-slate-200 hover:border-ebkOrange text-sm transition">📡 TEKNOFEST ve TÜBİTAK yarışmalarına hazırlanmak</button>
+            </div>
+          </div>
+
+          <div>
+            <p class="font-bold text-ebkNavy text-sm mb-3">3. Bir ekip çalışmasında arkadaşların en çok hangi yönüne güvenir?</p>
+            <div class="grid sm:grid-cols-2 gap-3">
+              <button type="button" onclick="selectAnswer(2, 'ik', this)" class="quiz-btn-2 text-left p-3.5 rounded-xl border border-slate-200 hover:border-ebkOrange text-sm transition">📋 İnsan ilişkilerim güçlüdür, herkesi bir arada tutarım</button>
+              <button type="button" onclick="selectAnswer(2, 'finans', this)" class="quiz-btn-2 text-left p-3.5 rounded-xl border border-slate-200 hover:border-ebkOrange text-sm transition">📊 Bütçe planlama ve ikna kabiliyetim yüksektir</button>
+              <button type="button" onclick="selectAnswer(2, 'basin', this)" class="quiz-btn-2 text-left p-3.5 rounded-xl border border-slate-200 hover:border-ebkOrange text-sm transition">📸 Görsel estetiğim ve dijital iletişim dilim iyidir</button>
+              <button type="button" onclick="selectAnswer(2, 'gezi', this)" class="quiz-btn-2 text-left p-3.5 rounded-xl border border-slate-200 hover:border-ebkOrange text-sm transition">🧭 Rota, lojistik ve saha organizasyonu planlarım</button>
+            </div>
+          </div>
+
+          <div class="pt-2 text-center">
+            <button type="button" onclick="showQuizResult()" class="px-8 py-3.5 rounded-full bg-ebkNavy hover:bg-ebkBlue text-white font-semibold text-sm transition shadow-md">
+              Sonucumu Göster 🚀
+            </button>
+          </div>
+        </div>
+
+        <div id="quiz-result" class="hidden mt-6 p-6 rounded-2xl bg-orange-50 border border-orange-200 text-center">
+          <div class="text-xs font-bold uppercase text-ebkOrange tracking-wider">Sana En Uygun Birim</div>
+          <h3 id="result-title" class="text-2xl font-extrabold text-ebkNavy mt-1"></h3>
+          <p id="result-desc" class="text-sm text-slate-600 mt-2 max-w-lg mx-auto"></p>
+          <a href="#uye-ol" class="inline-block mt-4 px-6 py-2.5 rounded-full bg-ebkOrange text-white text-xs font-bold hover:bg-orange-600 transition">
+            Bu Birime Başvur →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Etkinlik Arşivimiz & Güncel Duyurular (Firebase Dinamik Bağlantılı) -->
+  <section id="etkinlikler" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <span class="text-ebkOrange font-bold text-sm uppercase tracking-wider">Faaliyetlerimiz & Duyurular</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-ebkNavy mt-2">Etkinlik Arşivimiz</h2>
+        </div>
+
+        <!-- Kategori Filtreleri -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterEvents('all', this)" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-ebkNavy text-white transition">Tümü</button>
+          <button onclick="filterEvents('zirve', this)" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Zirve & Eğitim</button>
+          <button onclick="filterEvents('gezi', this)" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Teknik Geziler</button>
+          <button onclick="filterEvents('sosyal', this)" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Sosyal & Spor</button>
+        </div>
+      </div>
+
+      <div id="events-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Admin panelinden eklenen güncel kayıtlar otomatik olarak bu listenin en başına eklenir -->
+
+        <div class="event-card p-6 rounded-2xl border border-slate-200 bg-slate-50/50 hover:shadow-md transition" data-category="zirve">
+          <span class="px-3 py-1 rounded-full bg-orange-100 text-ebkOrange text-xs font-bold">Zirve & Kariyer</span>
+          <h3 class="font-bold text-ebkNavy text-lg mt-3">10. ProjeT Kariyer Zirvesi</h3>
+          <p class="text-xs text-slate-500 mt-1">Sabancı Kültür Merkezi • Geleneksel Ana Etkinlik</p>
+          <p class="text-sm text-slate-600 mt-3">Trendyol Group, LC Waikiki, Unilever, Beko ve Norm Holding yöneticilerinin katılımıyla gerçekleşen kulübümüzün en büyük organizasyonu.</p>
+        </div>
+
+        <div class="event-card p-6 rounded-2xl border border-slate-200 bg-slate-50/50 hover:shadow-md transition" data-category="gezi">
+          <span class="px-3 py-1 rounded-full bg-blue-100 text-ebkBlue text-xs font-bold">Teknik Gezi</span>
+          <h3 class="font-bold text-ebkNavy text-lg mt-3">Mercedes-Benz Türk & TUSAŞ Buluşmaları</h3>
+          <p class="text-xs text-slate-500 mt-1">Şehir Dışı Teknik Gezi Programı</p>
+          <p class="text-sm text-slate-600 mt-3">Mercedes-Benz Türk Eğitim Merkezi ve TUSAŞ (Türk Havacılık Uzay Sanayii) tesislerinde üretim ve havacılık teknolojileri saha incelemesi.</p>
+        </div>
+
+        <div class="event-card p-6 rounded-2xl border border-slate-200 bg-slate-50/50 hover:shadow-md transition" data-category="zirve">
+          <span class="px-3 py-1 rounded-full bg-orange-100 text-ebkOrange text-xs font-bold">Seminer</span>
+          <h3 class="font-bold text-ebkNavy text-lg mt-3">Toyota Boshoku ile Yalın Gelecek & ERP</h3>
+          <p class="text-xs text-slate-500 mt-1">Mühendislik Fakültesi F Blok Konferans Salonu</p>
+          <p class="text-sm text-slate-600 mt-3">Toyota Üretim Sistemi (TPS), yalın üretim uygulamaları ve Netsim Yazılım ile ERP iş süreçleri eğitimleri.</p>
+        </div>
+
+        <div class="event-card p-6 rounded-2xl border border-slate-200 bg-slate-50/50 hover:shadow-md transition" data-category="gezi">
+          <span class="px-3 py-1 rounded-full bg-blue-100 text-ebkBlue text-xs font-bold">Teknik Gezi</span>
+          <h3 class="font-bold text-ebkNavy text-lg mt-3">ASPİLSAN, İstikbal, Boyçelik & Yataş</h3>
+          <p class="text-xs text-slate-500 mt-1">Kayseri Sanayi Teknik Gezileri</p>
+          <p class="text-sm text-slate-600 mt-3">Enerji depolama teknolojilerinden mobilya ve çelik üretimine kadar Kayseri'nin dev sanayi kuruluşlarına düzenlenen saha gezileri.</p>
+        </div>
+
+        <div class="event-card p-6 rounded-2xl border border-slate-200 bg-slate-50/50 hover:shadow-md transition" data-category="sosyal">
+          <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-bold">Sosyal Sorumluluk</span>
+          <h3 class="font-bold text-ebkNavy text-lg mt-3">Köy Okulu & Fidan Dikme Projeleri</h3>
+          <p class="text-xs text-slate-500 mt-1">Toplumsal Katkı Etkinlikleri</p>
+          <p class="text-sm text-slate-600 mt-3">Köy okullarının yenilenmesi, çocuklarla etkinlik günleri ve Talas Belediyesi / Kızılay işbirliğiyle fidan dikme organizasyonları.</p>
+        </div>
+
+        <div class="event-card p-6 rounded-2xl border border-slate-200 bg-slate-50/50 hover:shadow-md transition" data-category="sosyal">
+          <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-bold">Kampüs & Spor</span>
+          <h3 class="font-bold text-ebkNavy text-lg mt-3">Geleneksel Voleybol Turnuvası & Text & Talk</h3>
+          <p class="text-xs text-slate-500 mt-1">Süleyman Demirel Spor Salonu & Kampüs</p>
+          <p class="text-sm text-slate-600 mt-3">Fakülteler arası geleneksel voleybol turnuvası, İngilizce konuşma günleri (Text & Talk) ve Mezunlar Buluşması.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Üyelik Başvurusu & Footer -->
+  <footer id="uye-ol" class="bg-ebkNavy text-white pt-20 pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-gradient-to-r from-ebkBlue to-blue-800 rounded-3xl p-8 sm:p-12 mb-16 flex flex-col lg:flex-row items-center justify-between gap-8 shadow-xl">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold">Sen de "Bir + Bir Biz Eder" Ailesine Katıl!</h2>
+          <p class="text-blue-100 text-sm sm:text-base mt-2 max-w-xl">
+            Aktif üye, proje lideri veya birim ekibi üyesi olarak üniversite hayatını kariyer basamağına dönüştür.
+          </p>
+        </div>
+        <a href="https://www.instagram.com/eruebk/" target="_blank" class="shrink-0 px-8 py-4 rounded-full bg-ebkOrange hover:bg-orange-600 text-white font-bold text-sm shadow-lg transition">
+          Üyelik Formuna Git ↗
+        </a>
+      </div>
+
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 border-t border-slate-800 pt-8 text-sm text-slate-400">
+        <div>
+          <span class="font-bold text-white">Erciyes Üniversitesi Endüstri ve Bilim Kulübü</span> • Geleceğe Yön Ver
+        </div>
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="https://www.instagram.com/eruebk/" target="_blank" class="hover:text-ebkOrange transition">Instagram (@eruebk)</a>
+          <a href="https://www.linkedin.com/company/eruendustrivebilim/" target="_blank" class="hover:text-ebkOrange transition">LinkedIn</a>
+          <a href="https://x.com/eruebk" target="_blank" class="hover:text-ebkOrange transition">X (Twitter)</a>
+          <a href="https://www.youtube.com/c/EndüstriveBilimKulübü" target="_blank" class="hover:text-ebkOrange transition">YouTube</a>
+        </div>
+      </div>
+
+      <!-- Tasarım & Geliştirme İmzası -->
+      <div class="mt-6 pt-5 border-t border-slate-800/60 text-center text-xs text-slate-300">
+        Tasarım & Geliştirme: Belinay Bayındır & Basın Yayın Birimi
+      </div>
+    </div>
+  </footer>
+
+  <!-- İnteraktif JS (3 Soruluk 7 Birimli Quiz & Etkinlik Filtresi) -->
+  <script>
+    const answers = [null, null, null];
+
+    function selectAnswer(qIndex, val, btnElement) {
+      answers[qIndex] = val;
+      document.querySelectorAll('.quiz-btn-' + qIndex).forEach(btn => {
+        btn.classList.remove('border-ebkOrange', 'bg-orange-50', 'font-semibold');
+      });
+      btnElement.classList.add('border-ebkOrange', 'bg-orange-50', 'font-semibold');
+    }
+
+    function showQuizResult() {
+      if (answers.includes(null)) {
+        alert('Lütfen 3 sorunun tamamını seç! ✨');
+        return;
+      }
+
+      const scores = { arge: 0, egitim: 0, ik: 0, gezi: 0, sosyal: 0, basin: 0, finans: 0 };
+      answers.forEach(ans => { scores[ans] = (scores[ans] || 0) + 1; });
+
+      let bestUnit = answers[0];
+      let maxScore = -1;
+      for (const [unit, score] of Object.entries(scores)) {
+        if (score > maxScore) {
+          maxScore = score;
+          bestUnit = unit;
+        }
+      }
+
+      const map = {
+        arge: {
+          title: '🚀 Proje ve Ar-Ge Birimi (ERUJET)',
+          desc: 'TÜBİTAK, TEKNOFEST ve İHA teknolojileriyle inovasyonun kalbinde yer almalısın!'
+        },
+        egitim: {
+          title: '🎓 Eğitim Birimi',
+          desc: 'ProjeT gibi dev kariyer zirveleri, paneller ve kişisel gelişim seminerleri planlamak tam sana göre!'
+        },
+        ik: {
+          title: '🤝 İnsan Kaynakları Birimi',
+          desc: 'Güçlü iletişiminle üyeler, ekip koordinasyonu ve kurumlar arasındaki köprüyü sen kurmalısın!'
+        },
+        gezi: {
+          title: '🏭 Teknik Gezi Birimi',
+          desc: 'Şehir içi ve şehir dışı fabrika gezileri planlayıp teoriyi üretim sahasında görmek senin alanın!'
+        },
+        sosyal: {
+          title: '🌱 Sosyal Sorumluluk ve Aktivite Birimi',
+          desc: 'Köy okulu projeleri, fidan dikimi ve kampüs spor turnuvalarıyla topluma değer katmak tam sana göre!'
+        },
+        basin: {
+          title: '📣 Basın Yayın Birimi',
+          desc: 'Afiş tasarımları, dijital iletişim ve sosyal medya yönetimiyle kulübün enerjisini sen yansıtmalısın!'
+        },
+        finans: {
+          title: '💼 Finans ve Mali İşler Birimi',
+          desc: 'Kurumsal sponsorluk anlaşmaları ve işbirlikleriyle büyük projelere güç katmak senin işin!'
+        }
+      };
+
+      const pick = map[bestUnit];
+      document.getElementById('result-title').textContent = pick.title;
+      document.getElementById('result-desc').textContent = pick.desc;
+      document.getElementById('quiz-result').classList.remove('hidden');
+    }
+
+    function filterEvents(category, btnElement) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-ebkNavy', 'text-white');
+        btn.classList.add('bg-slate-100', 'text-slate-700');
+      });
+      btnElement.classList.remove('bg-slate-100', 'text-slate-700');
+      btnElement.classList.add('bg-ebkNavy', 'text-white');
+
+      document.querySelectorAll('.event-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+  <!-- Firebase Firestore Dinamik Etkinlik & Duyuru Çekici -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+    import { getFirestore, collection, getDocs, orderBy, query } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+
+    const firebaseConfig = {
+      projectId: "eruebk-53767"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    async function dinamikEtkinlikleriYukle() {
+      const grid = document.getElementById("events-grid");
+      if (!grid) return;
+
+      try {
+        const q = query(collection(db, "etkinlikler"), orderBy("olusturulma", "asc"));
+        const snap = await getDocs(q);
+
+        snap.forEach((doc) => {
+          const veri = doc.data();
+          const isEtkinlik = veri.tur === "Etkinlik";
+          const rozetSinifi = isEtkinlik
+            ? "bg-orange-100 text-ebkOrange"
+            : "bg-blue-100 text-ebkBlue";
+
+          const kartHTML = `
+            <div class="event-card p-6 rounded-2xl border-2 border-ebkOrange/40 bg-orange-50/30 hover:shadow-md transition" data-category="zirve">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-3 py-1 rounded-full ${rozetSinifi} text-xs font-bold">${veri.tur || "Duyuru"}</span>
+                <span class="text-xs font-semibold text-ebkOrange">YENİ</span>
+              </div>
+              <h3 class="font-bold text-ebkNavy text-lg mt-3">${veri.baslik}</h3>
+              <p class="text-xs text-slate-500 mt-1">${veri.tarih ? "📅 " + veri.tarih : "ERÜ Endüstri ve Bilim Kulübü"}</p>
+              <p class="text-sm text-slate-600 mt-3">${veri.aciklama || ""}</p>
+            </div>
+          `;
+
+          grid.insertAdjacentHTML("afterbegin", kartHTML);
+        });
+      } catch (err) {
+        console.error("Firestore etkinlik yükleme hatası:", err);
+      }
+    }
+
+    dinamikEtkinlikleriYukle();
+  </script>
+</body>
+</html>

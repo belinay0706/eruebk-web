@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERÜ EBK | Yönetim Paneli</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #f4f6f9; margin: 0; color: #1e293b; }
+        header { background: #0f294a; color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid #f97316; }
+        .container { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+        .card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin-bottom: 2rem; }
+        input, textarea, select { width: 100%; padding: 0.8rem; margin: 0.5rem 0 1rem; border: 1px solid #cbd5e1; border-radius: 8px; box-sizing: border-box; font-size: 1rem; }
+        button { background: #f97316; color: white; border: none; padding: 0.8rem 1.5rem; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 1rem; width: 100%; }
+        button:hover { background: #ea580c; }
+        .btn-del { background: #ef4444; width: auto; padding: 0.4rem 0.8rem; font-size: 0.85rem; }
+        .item { border-bottom: 1px solid #e2e8f0; padding: 1rem 0; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+        .badge { background: #0f294a; color: white; padding: 0.2rem 0.6rem; border-radius: 6px; font-size: 0.75rem; }
+        #panel { display: none; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div><strong>ERÜ EBK</strong> | Yönetim Paneli</div>
+    <button onclick="cikisYap()" id="cikisBtn" style="display:none; background:#1e3a8a; width:auto; padding:0.4rem 1rem;">Çıkış</button>
+</header>
+
+<div class="container">
+    <!-- Basit Şifre Ekranı -->
+    <div id="girisKutusu" class="card" style="max-width:400px; margin:4rem auto; text-align:center;">
+        <h2 style="color:#0f294a; margin-top:0;">Yönetici Girişi</h2>
+        <p style="color:#64748b; font-size:0.9rem;">Geleceğe Yön Ver — İçerik Yönetimi</p>
+        <input type="password" id="pinInput" placeholder="Panel Şifresi" onkeypress="if(event.key==='Enter') girisKontrol()">
+        <button onclick="girisKontrol()">Panele Gir</button>
+        <p id="hataMesaji" style="color:#ef4444; font-size:0.9rem; display:none; margin-top:0.8rem;">Hatalı şifre!</p>
+    </div>
+
+    <!-- Ana Yönetim Ekranı -->
+    <div id="panel">
+        <div class="card">
+            <h3 style="color:#0f294a; margin-top:0;">Yeni Etkinlik / Duyuru Ekle</h3>
+            <select id="tur">
+                <option value="Etkinlik">Etkinlik</option>
+                <option value="Duyuru">Duyuru</option>
+            </select>
+            <input type="text" id="baslik" placeholder="Başlık (Örn: Teknik Gezi Başvuruları)">
+            <input type="date" id="tarih">
+            <textarea id="aciklama" rows="3" placeholder="Kısa açıklama veya detaylar..."></textarea>
+            <button onclick="icerikEkle()">Yayınla</button>
+        </div>
+
+        <div class="card">
+            <h3 style="color:#0f294a; margin-top:0;">Yayındaki Etkinlik ve Duyurular</h3>
+            <div id="liste">Yükleniyor...</div>
+        </div>
+    </div>
+</div>
+
+<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+    import { getFirestore, collection, addDoc, getDocs, deleteDoc, doc, orderBy, query, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+
+    const firebaseConfig = {
+        projectId: "eruebk-53767"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    // Panel Şifresi (İstediğin zaman buradan değiştirebilirsin)
+    const PANEL_SIFRESI = "ebk2026";
+
+    window.girisKontrol = () => {
+        const girilen = document.getElementById("pinInput").value;
+        if (girilen === PANEL_SIFRESI) {
+            sessionStorage.setItem("ebk_admin", "ok");
+            paneliAc();
+        } else {
+            document.getElementById("hataMesaji").style.display = "block";
+        }
+    };
+
+    window.cikisYap = () => {
+        sessionStorage.removeItem("ebk_admin");
+        location.reload();
+    };
+
+    function paneliAc() {
+        document.getElementById("girisKutusu").style.display = "none";
+        document.getElementById("panel").style.display = "block";
+        document.getElementById("cikisBtn").style.display = "block";
+        verileriGetir();
+    }
+
+    if (sessionStorage.getItem("ebk_admin") === "ok") {
+        paneliAc();
+    }
+
+    window.icerikEkle = async () => {
+        const tur = document.getElementById("tur").value;
+        const baslik = document.getElementById("baslik").value.trim();
+        const tarih = document.getElementById("tarih").value;
+        const aciklama = document.getElementById("aciklama").value.trim();
+
+        if (!baslik) return alert("Lütfen bir başlık yaz!");
+
+        try {
+            await addDoc(collection(db, "etkinlikler"), {
+                tur, baslik, tarih, aciklama,
+                olusturulma: serverTimestamp()
+            });
+            document.getElementById("baslik").value = "";
+            document.getElementById("aciklama").value = "";
+            verileriGetir();
+        } catch (e) {
+            alert("Hata oluştu: " + e.message);
+        }
+    };
+
+    window.icerikSil = async (id) => {
+        if (!confirm("Bu kaydı silmek istediğine emin misin?")) return;
+        await deleteDoc(doc(db, "etkinlikler", id));
+        verileriGetir();
+    };
+
+    async function verileriGetir() {
+        const liste = document.getElementById("liste");
+        const q = query(collection(db, "etkinlikler"), orderBy("olusturulma", "desc"));
+        const snap = await getDocs(q);
+        liste.innerHTML = "";
+        if (snap.empty) {
+            liste.innerHTML = "<p style='color:#64748b;'>Henüz eklenmiş bir içerik yok.</p>";
+            return;
+        }
+        snap.forEach((d) => {
+            const veri = d.data();
+            liste.innerHTML += `
+                <div class="item">
+                    <div>
+                        <span class="badge">${veri.tur}</span> <strong>${veri.baslik}</strong>
+                        <div style="font-size:0.85rem; color:#64748b; margin-top:4px;">${veri.tarih || ""} — ${veri.aciklama || ""}</div>
+                    </div>
+                    <button class="btn-del" onclick="icerikSil('${d.id}')">Sil</button>
+                </div>
+            `;
+        });
+    }
+</script>
+</body>
+</html>
